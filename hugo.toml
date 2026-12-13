@@ -1,0 +1,114 @@
+baseURL = "https://blog.yzg1324.xyz/"
+title = "laoyao 的博客"
+theme = "PaperMod"
+
+locale = "zh-cn"
+defaultContentLanguage = "zh"
+hasCJKLanguage = true
+
+enableRobotsTXT = true
+enableEmoji = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+summaryLength = 60
+
+[pagination]
+  pagerSize = 10
+
+[minify]
+  disableXML = true
+  minifyOutput = true
+
+[params]
+  env = "production"
+  description = "记录折腾、代码与生活的一些想法"
+  keywords = ["博客", "Hugo", "PaperMod", "笔记"]
+  author = "laoyao"
+  DateFormat = "2006-01-02"
+  defaultTheme = "auto"
+  disableThemeToggle = false
+  disableSpecial1stPost = false
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = true
+  ShowRssButtonInSectionTermList = true
+  ShowFullTextinRSS = true
+  ShowToc = true
+  TocOpen = false
+  comments = false
+  hidemeta = false
+  ShowLastMod = false
+
+  [params.homeInfoParams]
+    Title = "laoyao 的博客"
+    Content = """
+这里是我的自留地，随手写点折腾笔记、代码片段和日常想法。
+
+用 Hugo + PaperMod 搭的，简洁、干净、加载快。
+"""
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/wubujiang"
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/index.xml"
+
+  [params.editPost]
+    URL = ""
+    Text = ""
+    appendFilePath = false
+
+  [params.assets]
+    disableHLJS = true
+    disableFingerprinting = false
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+    [markup.goldmark.parser]
+      autoHeadingID = true
+      autoHeadingIDType = "github"
+    [markup.goldmark.parser.attribute]
+      block = true
+      title = true
+  [markup.highlight]
+    noClasses = true
+    codeFences = true
+    guessSyntax = true
+    lineNos = false
+    style = "monokai"
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 5
+    ordered = false
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "文章"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "archives"
+    name = "归档"
+    url = "/archives/"
+    weight = 20
+  [[menu.main]]
+    identifier = "tags"
+    name = "标签"
+    url = "/tags/"
+    weight = 30
+  [[menu.main]]
+    identifier = "search"
+    name = "搜索"
+    url = "/search/"
+    weight = 40
