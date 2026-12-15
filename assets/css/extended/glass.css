@@ -495,10 +495,14 @@ details.toc,
 [data-theme="dark"] details.toc {
     margin-bottom: 26px;
     border-radius: 14px;
-    background: var(--gl-card);
-    border: 1px solid var(--gl-line-soft);
+    background: rgba(255, 255, 255, 0.3);
+    border: 1px solid var(--gl-line);
     -webkit-backdrop-filter: var(--gl-blur-sm);
     backdrop-filter: var(--gl-blur-sm);
+}
+
+[data-theme="dark"] details.toc {
+    background: rgba(255, 255, 255, 0.05);
 }
 
 details.toc summary {
@@ -556,10 +560,15 @@ details.toc summary {
 .paginav,
 .share-buttons {
     border-radius: 16px;
-    background: var(--gl-card);
-    border: 1px solid var(--gl-line-soft);
+    background: rgba(255, 255, 255, 0.3);
+    border: 1px solid var(--gl-line);
     -webkit-backdrop-filter: var(--gl-blur-sm);
     backdrop-filter: var(--gl-blur-sm);
+}
+
+[data-theme="dark"] .paginav,
+[data-theme="dark"] .share-buttons {
+    background: rgba(255, 255, 255, 0.05);
 }
 
 .paginav a:hover {
